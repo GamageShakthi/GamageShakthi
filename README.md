@@ -76,19 +76,6 @@ Hardware • Cryptography • Robotics • Embedded Systems
 - Student Mentor — Academic & Technical Skill Mentorship for Junior Undergraduates
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GamageShakthi&show_icons=true&theme=dark" alt="Shakthi's GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GamageShakthi&layout=donut-vertical&theme=dark" alt="Top Languages" />
-</p>
-
----
-
 ### 📫 Connect with Me
 - 📧 Email: shakthigamages@gmail.com
 - 💼 LinkedIn: [Shakthi Gamage](https://linkedin.com/in/your-linkedin-handle)
